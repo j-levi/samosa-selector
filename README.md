@@ -2,7 +2,7 @@ Here’s the modified README for the Samosa Selector project while keeping the s
 
 ---
 
-# WEB102 Prework - **Samosa Selector**
+# WEB102 Lab2 - **Samosa Selector**
 
 Submitted by: **James Levi Z23677798**
 
